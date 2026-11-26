@@ -1,0 +1,5 @@
+sku,title,variant_title,price,compare_at_price,cogs,min_margin_floor,monthly_baseline_units,bundle_name,bundle_cost,bundle_perceived_value
+EQ-TEST-CRE,Creatine Monohydrate 500g,Unflavored 500g,38.00,45.00,12.00,0.35,240,Free Travel Scoop + Shaker,2.20,11.00
+EQ-TEST-WHEY,Grass-Fed Whey Isolate 2lb,Vanilla Bean,58.00,64.00,24.00,0.38,180,Free Sample Stick Pack,1.80,9.50
+EQ-TEST-MAG,Magnesium Glycinate 90 Capsules,90 Capsules,34.00,,10.50,0.40,160,Sleep Guide + Travel Tin,1.50,8.00
+EQ-TEST-ELEC,Electrolytes Hydration Mix,Citrus 30-Pack,32.00,36.00,9.00,0.35,210,Mini Mixing Bottle,2.00,10.00

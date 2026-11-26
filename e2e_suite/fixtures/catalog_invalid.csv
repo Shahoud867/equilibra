@@ -1,0 +1,5 @@
+sku,title,variant_title,price,compare_at_price,cogs,min_margin_floor,monthly_baseline_units
+EQ-BAD-NEG,Invalid Negative COGS Product,Default,45.00,,-5.00,0.35,100
+EQ-BAD-FLOOR,Invalid Margin Floor Product,Default,45.00,,15.00,1.25,100
+EQ-BAD-PRICE,Invalid Zero Price Product,Default,0.00,,10.00,0.35,100
+,Missing SKU Row,Default,30.00,,10.00,0.30,100

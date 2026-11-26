@@ -1,0 +1,22 @@
+{
+  "name": "equilibra-e2e-suite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Opaque-box Playwright E2E test suite for Equilibra (Tiers 1-4 + Restart Persistence)",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test:list": "playwright test --list",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:tier1": "playwright test tests/tier1_features.spec.ts",
+    "test:tier2": "playwright test tests/tier2_boundaries.spec.ts",
+    "test:tier3": "playwright test tests/tier3_cross_feature.spec.ts",
+    "test:tier4": "playwright test tests/tier4_real_world.spec.ts",
+    "test:restart": "playwright test tests/restart_persistence.spec.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.13.0",
+    "typescript": "^5.7.3"
+  }
+}
