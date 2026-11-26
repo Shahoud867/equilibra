@@ -1,0 +1,1 @@
+"""Equilibra backend application package."""
