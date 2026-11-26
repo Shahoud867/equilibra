@@ -1,0 +1,53 @@
+# Python & Backend Virtualenv / Cache
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Runtime SQLite Databases & WAL/SHM artifacts
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+backend/data/*.db-journal
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Frontend / Node / Next.js
+node_modules/
+frontend/node_modules/
+frontend/.next/
+.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+
+# E2E / Playwright
+e2e_suite/node_modules/
+e2e_suite/.e2e_state/
+e2e_suite/test-results/
+e2e_suite/playwright-report/
+e2e_suite/blob-report/
+playwright/.cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
