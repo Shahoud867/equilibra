@@ -1,0 +1,28 @@
+[
+  {
+    "sku": "EQ-JSON-01",
+    "title": "Daily Greens Superfood Powder",
+    "variant_title": "30 Servings",
+    "price": 48.0,
+    "compare_at_price": 56.0,
+    "cogs": 16.0,
+    "min_margin_floor": 0.4,
+    "monthly_baseline_units": 200,
+    "bundle_name": "Insulated Frother + Scoop",
+    "bundle_cost": 3.0,
+    "bundle_perceived_value": 14.0
+  },
+  {
+    "sku": "EQ-JSON-02",
+    "title": "Marine Collagen Peptides",
+    "variant_title": "300g Jar",
+    "price": 44.0,
+    "compare_at_price": null,
+    "cogs": 15.0,
+    "min_margin_floor": 0.35,
+    "monthly_baseline_units": 150,
+    "bundle_name": "Travel Sachet 5-Pack",
+    "bundle_cost": 2.0,
+    "bundle_perceived_value": 10.0
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": 9201,
+      "title": "Grass-Fed Whey Isolate",
+      "handle": "grass-fed-whey-isolate",
+      "vendor": "VeloSports Supps",
+      "product_type": "Supplements",
+      "variants": [
+        {
+          "id": 920101,
+          "product_id": 9201,
+          "title": "2lb Chocolate",
+          "price": "56.00",
+          "compare_at_price": null,
+          "sku": "AV-WHEY-2LB",
+          "available": false
+        }
+      ]
+    }
+  ]
+}

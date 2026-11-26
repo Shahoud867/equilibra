@@ -1,0 +1,59 @@
+{
+  "products": [
+    {
+      "id": 9101,
+      "title": "Creatine Monohydrate",
+      "handle": "creatine-monohydrate",
+      "vendor": "TitanFuel Labs",
+      "product_type": "Supplements",
+      "variants": [
+        {
+          "id": 910101,
+          "product_id": 9101,
+          "title": "300g Unflavored",
+          "price": "28.99",
+          "compare_at_price": "39.99",
+          "sku": "av-creatine-300",
+          "available": true,
+          "inventory_quantity": 45
+        }
+      ]
+    },
+    {
+      "id": 9102,
+      "title": "Grass-Fed Whey Isolate",
+      "handle": "grass-fed-whey-isolate",
+      "vendor": "TitanFuel Labs",
+      "product_type": "Supplements",
+      "variants": [
+        {
+          "id": 910201,
+          "product_id": 9102,
+          "title": "2lb Chocolate",
+          "price": "98.00",
+          "compare_at_price": "135.00",
+          "sku": "  AV-WHEY-2LB ",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": 9103,
+      "title": "Magnesium Glycinate",
+      "handle": "magnesium-glycinate",
+      "vendor": "TitanFuel Labs",
+      "product_type": "Supplements",
+      "variants": [
+        {
+          "id": 910301,
+          "product_id": 9103,
+          "title": "120 Capsules",
+          "price": "30.00",
+          "compare_at_price": "",
+          "sku": "",
+          "available": true
+        }
+      ]
+    }
+  ]
+}
